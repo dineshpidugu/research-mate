@@ -1,0 +1,29 @@
+[project]
+name = "python-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dinesh", email = "pidugudinesh05@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.1",
+    "langchain-text-splitters>=1.2.0",
+    "load-dotenv>=0.1.0",
+    "numpy>=2.5.5",
+    "pymupdf>=2.3",
+    "python-dotenv>=1.2.4",
+    "tokenizers==0.20.3",
+]
+
+[project.scripts]
+python-agent = "python_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
