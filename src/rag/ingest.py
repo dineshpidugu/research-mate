@@ -2,25 +2,39 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from .pdf_extraction import extract_data
 import numpy as np
 
-data=extract_data("Final_PAPER.pdf")
+import uuid
+
+PDF_NAME = "Final_PAPER.pdf"
+data=extract_data(PDF_NAME)
 
 text_splitter = RecursiveCharacterTextSplitter(
-    chunk_size = 100
-      , chunk_overlap =0 , separators=[". ","\n\n","\n",]
+    chunk_size = 500
+      , chunk_overlap = 100 , separators=[". ","\n\n","\n"," "]
 )
 
-chunks = text_splitter.split_text(data)
 
-# print(chunks)
-from .db import collection
+from .db import collection,embedding
 
-ids= [str(i) for i in range(len(chunks))]
+for i in range(len(data)):
+    chunks = text_splitter.split_text(data[i])
 
+    # print(chunks)
+    vectors =embedding.embed_documents(chunks)
+    ids= [str(uuid.uuid4()) for _ in range(len(chunks))]
 
-collection.add(
-    ids=ids,
-    documents=chunks
-)
+    collection.add(
+        ids=ids,
+        documents=chunks,
+        embeddings=vectors,
+            metadatas=[
+            {
+                "pdf": PDF_NAME,
+                "page": i + 1
+            }
+            for _ in chunks
+        ]
+
+    )
 
 
 # def retirve_data(query: str):

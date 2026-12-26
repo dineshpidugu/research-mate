@@ -9,7 +9,7 @@ def extract_data(file: str):
     print(BASE_URL)
 
     pdf = pymupdf.open(BASE_URL / file)
-    all_data = ""
+    all_data = []
     for page in pdf:
 
         text = page.get_text()
@@ -18,7 +18,7 @@ def extract_data(file: str):
         text = re.sub(r"\n{3,}", "\n\n", text)
         # Normalize whitespace
         text = re.sub(r"\s+", " ", text)
-        all_data+=text
+        all_data+=[text]
         # print(text,end="\n\n\n")
 
     return all_data
