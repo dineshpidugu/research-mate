@@ -34,19 +34,26 @@ search = TavilySearch(max_results=5)
 
 webchain = (
     RunnablePassthrough.assign(results=lambda x: search.invoke({"query": x["query"]}))
-    | web_prompt
-    | llm
-    | StrOutputParser()
+    .assign(findings=web_prompt | llm | StrOutputParser())
 )
 
+def format_sources(results):
+    pages = results.get("results", []) if isinstance(results, dict) else []
+    return "\n\n".join(f"URL: {page['url']}\n{page['content']}" for page in pages)
+
+def join_text(previous, new):
+    return f"{previous}\n\n{new}" if previous else new
+
 def websearch(state:State):
-    findings = webchain.invoke({
+    output = webchain.invoke({
         "plan" : state["plan"],
         "topic" : state["topic"],
         "query" : state.get("search_query") or state["topic"]
     })
-    previous = state.get("web_search")
-    return {"web_search": f"{previous}\n\n{findings}" if previous else findings}
+    return {
+        "web_search": join_text(state.get("web_search"), output["findings"]),
+        "web_sources": join_text(state.get("web_sources"), format_sources(output["results"]))
+    }
 
 rag_prompt = ChatPromptTemplate.from_messages([
     ("system", """You are the document research agent in a research pipeline. Find what the local

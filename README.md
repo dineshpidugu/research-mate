@@ -98,6 +98,6 @@ On the Gemini free tier, scoring can be slow or fail because of rate limits.
 ## Known limitations
 
 - Follow-up questions are searched as typed, so retrieval can miss when a question depends on earlier chat.
-- The fact checker reads the research summaries, not the raw search results.
+- The fact checker compares web claims with the Tavily snippets, not full pages. Document claims are checked against the summary only.
 - The research pipeline searches with the topic, not the planner's queries. Only retries use a new query.
 - The research pipeline has no evaluation yet.

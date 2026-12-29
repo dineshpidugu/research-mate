@@ -5,6 +5,7 @@ from typing import TypedDict
 class State(TypedDict):
     plan: str
     web_search: str
+    web_sources: str
     doc_search : str
     fact_check: str
     final_response: str
