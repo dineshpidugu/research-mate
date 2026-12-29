@@ -1,0 +1,101 @@
+id,type,follows,page,question,reference
+1,fact,,1,What is the title of the paper?,Unimodal Emotion Recognition from Facial Expressions Using Deep Learning.
+2,fact,,1,Who is the Assistant Professor among the authors?,"V. Krishna Sameera, Assistant Professor in the Department of IT."
+3,fact,,1,Which institution are the authors from?,"ANITS, Sangivalasa, Visakhapatnam."
+4,fact,,1,Name the authors of the paper.,"V. Krishna Sameera, Pidugu Dinesh, Chinnala Chaitanya Naidu, Gulivindala Sudeer Dora and Allada Pavan Kumar."
+5,fact,,1,What are the keywords of the paper?,"Facial Emotion Recognition, ResNet50, LSTM, GRU, Hybrid Deep Learning, Computer Vision, Transfer Learning, Sequence Modeling."
+6,fact,,1,What problem does the paper address?,Traditional models often fail to capture the complex spatial and sequential dependencies needed for accurate facial emotion classification.
+7,fact,,1,What kind of model do the authors propose?,A hybrid deep learning model that combines a pre-trained ResNet50 CNN with LSTM and GRU recurrent layers.
+8,fact,,1,What is the size of the feature vector extracted by ResNet50?,2048 dimensions.
+9,fact,,1,How many units does the LSTM layer have?,128 units.
+10,fact,,1,How many units does the GRU layer have?,64 units.
+11,fact,,1,How many emotion classes does the model predict?,Eight emotion classes.
+12,fact,,1,Which dataset is used to train the model?,The CK+ dataset.
+13,fact,,1,What learning rate is used for fine-tuning?,1 x 10^-5.
+14,fact,,1,What accuracy does the abstract report?,89.47% accuracy.
+15,fact,,1,What applications does the abstract suggest for the system?,Real-time emotion recognition in smart environments and psychological monitoring.
+16,fact,,1,What does FER stand for?,Facial Emotion Recognition.
+17,fact,,1,What does HCI stand for?,Human-Computer Interaction.
+18,fact,,1,Which handcrafted features did traditional FER approaches rely on?,Local Binary Patterns (LBP) and Histogram of Oriented Gradients (HOG).
+19,fact,,1,What is the limitation of handcrafted features?,They often lack generalization across diverse datasets.
+20,why,,1,Why is real-time emotion recognition still difficult?,"Facial features vary a lot within a class: the same emotion can look different across individuals, lighting conditions and camera angles."
+21,why,,1,Why do spatial-only models struggle with Fear and Surprise?,The two share spatial characteristics but differ in temporal dynamics and intensity.
+22,fact,,1,What are the two stages of the proposed approach?,"First, a pre-trained ResNet-50 extracts 2048-dimensional spatial features from detected faces; second, a stacked LSTM and GRU processes those features."
+23,fact,,2,What are the key contributions of the paper?,"An optimized SSD-based preprocessing pipeline, integration of ResNet50 with dual recurrent layers for eight-class classification, and a two-phase fine-tuning strategy."
+24,fact,,2,How many studies does the literature survey review?,Ten key studies.
+25,fact,,2,What accuracy did MobileNetV2 achieve on RAF-DB?,58%.
+26,fact,,2,What accuracy did ShuffleNetV2 achieve on RAF-DB?,65%.
+27,fact,,2,What accuracy did the CLCN model reach?,63%.
+28,fact,,2,How did pre-trained AlexNet and VGG-16 perform on basic emotion tasks?,They achieved only 55.0% to 56.73% accuracy.
+29,fact,,2,What accuracy did VGGNet achieve?,73.28%.
+30,fact,,2,What accuracy did CNN-based student monitoring systems report on FER-2013?,70%.
+31,fact,,2,What did Guler and Akbulut achieve by combining EEG with facial expressions?,"97.8% accuracy, using Transformer, LSTM and GRU models."
+32,fact,,2,What real-world challenges do surveys identify for FER?,"Illumination changes, pose variations and occlusions."
+33,fact,,2,Which preprocessing technique is recommended for real-world challenges?,Robust face preprocessing such as MTCNN.
+34,fact,,2,Which benchmark dataset is named as crucial for reliable evaluation?,"CK+, along with consistent labeling strategies."
+35,fact,,2,Which three signals do tri-modal systems combine?,"Facial expressions, speech and EEG."
+36,fact,,2,What challenge do tri-modal systems face?,Practical deployment challenges.
+37,fact,,2,How many interconnected modules does the architecture have?,Five.
+38,fact,,2,Which model detects faces in the data preprocessing step?,MTCNN.
+39,fact,,2,What size are the faces resized from and to?,From 48x48 to 224x224.
+40,why,,2,Why are grayscale images converted to three channels?,For compatibility with ResNet50.
+41,fact,,2,What range are images normalized to?,"The [0, 1] range, for stable training."
+42,why,,2,Why was ResNet50 chosen as the feature extractor?,Its residual (shortcut) connections help mitigate vanishing gradients in deep networks.
+43,fact,,3,Which pre-trained weights are used for transfer learning?,ImageNet weights.
+44,fact,,3,At which layer is ResNet50 truncated?,At the global average pooling layer.
+45,why,,3,What is the benefit of using ImageNet weights?,The model benefits from pre-learned visual features such as edges and textures.
+46,why,,3,How can an LSTM be used when the input is a single image?,"The 2048-dimensional vector is treated as a sequence of length one, so the gating mechanisms can refine the features."
+47,why,,3,Why is a GRU layer added after the LSTM?,"It refines features with fewer parameters, reducing overfitting while still modelling complex dependencies."
+48,fact,,3,How many units does the dense layer have and which activation does it use?,256 units with ReLU activation.
+49,fact,,3,What dropout rate is used?,0.3.
+50,fact,,3,What activation function does the final layer use?,"Softmax, with 8 units."
+51,fact,,3,Which GPU was used for training?,An NVIDIA Tesla T4 with 16 GB of VRAM.
+52,fact,,3,How many parameters does the ResNet50 model being fine-tuned have?,More than 24 million.
+53,fact,,3,What environment was the training run in?,"Ubuntu via Google Colab, with 12.7 GB of RAM."
+54,fact,,3,Which TensorFlow version was used?,TensorFlow 2.15.0 with Keras.
+55,fact,,3,Which tool handled face detection in the software architecture?,OpenCV (SSD).
+56,fact,,3,Which Keras API connected ResNet50 to the recurrent layers?,The Keras Functional API.
+57,fact,,3,Which libraries were used for evaluation plots?,Matplotlib and Seaborn.
+58,why,,3,Why was a staged learning strategy used?,To prevent catastrophic forgetting of the ImageNet features.
+59,fact,,3,What happens in phase 1 of training?,ResNet50 is frozen and the LSTM/GRU layers are trained with Adam at a learning rate of 1 x 10^-3.
+60,fact,,3,What happens in phase 2 of training?,The entire model is unfrozen and fine-tuned with a lower learning rate of 1 x 10^-5.
+61,fact,,3,What batch size was used?,32.
+62,why,,3,Why was that batch size chosen?,To prevent out-of-memory errors on the T4 GPU.
+63,fact,,3,How is the ResNet50 output reshaped for the LSTM?,"From (None, 2048) to (None, 1, 2048), forming a pseudo-sequence."
+64,fact,,4,What test accuracy does the results section report?,87% test accuracy (the abstract and conclusion report 89.47%).
+65,fact,,4,What are the macro and weighted F1-scores?,Macro F1-score 0.67 and weighted F1-score 0.87.
+66,fact,,4,Which emotion was classified perfectly?,Surprise.
+67,fact,,4,"Apart from Surprise, which emotion showed strong performance?",Neutral.
+68,fact,,4,What accuracy did the standalone LSTM achieve?,85.4%.
+69,fact,,4,What accuracy did the standalone GRU achieve?,86.6%.
+70,fact,,4,What accuracy did the LSTM+GRU model achieve in Table II?,89.4%.
+71,compare,,4,"Which performed better on its own, LSTM or GRU?","GRU, with 86.6% against 85.4% for LSTM."
+72,compare,,4,How much does the hybrid model improve over the standalone GRU?,The paper says about 3.2%; its Table II figures (89.4% and 86.6%) differ by 2.8 points.
+73,fact,,4,Over how many epochs is training and validation accuracy shown?,100 epochs.
+74,fact,,4,After how many epochs does the model converge?,About 45 epochs.
+75,fact,,4,Was significant overfitting observed?,"No. There is a minor gap between training and validation accuracy after epoch 40, within acceptable limits."
+76,compare,,4,How does the current study compare with VGGNet in the comparison table?,The proposed ResNet50+LSTM+GRU reached 89.47% against 73.28% for VGGNet.
+77,fact,,5,What future improvement is proposed for edge devices?,Model optimization to enable real-time deployment on low-power edge devices.
+78,fact,,5,How could class imbalance be reduced in future work?,By generating synthetic samples for underrepresented classes (data augmentation).
+79,fact,,5,How could the model be extended to video?,By processing video sequences to better learn how facial expressions change over time.
+80,fact,,5,List the future scope of the work.,"Edge deployment optimization, data augmentation and video-based emotion recognition."
+81,fact,,2,From what to what did adding EEG improve accuracy in the bi-modal studies?,From 91.8% (unimodal facial) to 97.8% and 97.15%.
+82,fact,,2,Which lightweight model is reported to perform worse than deeper residual networks?,"MobileNetV2, at 58%."
+83,followup,9,1,And how many does the GRU after it have?,64 units.
+84,followup,12,2,Which face detector is used on it?,MTCNN is used to detect faces in the CK+ images.
+85,followup,38,2,What size are they resized to after that?,224x224.
+86,followup,49,3,Why is it used?,The dropout layer reduces overfitting and improves generalization.
+87,followup,51,3,How much memory does it have?,16 GB of VRAM.
+88,followup,59,3,And what about the second phase?,The whole model is unfrozen and fine-tuned with a learning rate of 1 x 10^-5.
+89,followup,61,3,Why that number?,A batch size of 32 prevents out-of-memory errors on the T4 GPU.
+90,followup,68,4,How does that compare with the GRU alone?,"The GRU alone reached 86.6%, higher than the LSTM's 85.4%."
+91,followup,65,4,Which of those two is higher?,The weighted F1-score (0.87) is higher than the macro F1-score (0.67).
+92,followup,80,5,Which of those helps with class imbalance?,Data augmentation with synthetic samples for underrepresented classes.
+93,offtopic,,,What is the capital of France?,I don't have enough information to answer this question.
+94,offtopic,,,Who won the 2022 FIFA World Cup?,I don't have enough information to answer this question.
+95,offtopic,,,How do I cook biryani?,I don't have enough information to answer this question.
+96,offtopic,,,What accuracy did the model achieve on the AffectNet dataset?,I don't have enough information to answer this question.
+97,offtopic,,,How long did the total training take in hours?,I don't have enough information to answer this question.
+98,offtopic,,,How many images are in the training split?,I don't have enough information to answer this question.
+99,offtopic,,,Which optimizer momentum value was used?,I don't have enough information to answer this question.
+100,offtopic,,,What is the inference speed of the model in frames per second?,I don't have enough information to answer this question.

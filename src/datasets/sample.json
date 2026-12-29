@@ -1,0 +1,964 @@
+[
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "What is the title of the paper?"
+    },
+    {
+        "response": "Krishna Sameera is the Assistant Professor in the Department of IT at ANITS.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "Who is the Assistant Professor among the authors?"
+    },
+    {
+        "response": "The authors are from ANITS.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "Which institution are the authors from?"
+    },
+    {
+        "response": "The authors mentioned are Krishna Sameera, Pidugu Dinesh, Chinnala Chaitanya Naidu, Gulivindala Sudeer Dora, and Allada Pavan Kumar.",
+        "retreived": [
+            1,
+            5
+        ],
+        "pages": [
+            1
+        ],
+        "question": "Name the authors of the paper."
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "What are the keywords of the paper?"
+    },
+    {
+        "response": "Achieving high-fidelity recognition in real-time remains a formidable challenge due to high intra-class variation in facial features, such as different lighting conditions, camera angles, and the same emotion appearing differently across individuals. Additionally, models based solely on spatial information struggle to distinguish visually similar expressions like Fear and Surprise.",
+        "retreived": [
+            3,
+            4
+        ],
+        "pages": [
+            1
+        ],
+        "question": "What problem does the paper address?"
+    },
+    {
+        "response": "The authors propose a hierarchical deep learning framework that integrates spatial feature extraction with temporal sequence modeling, utilizing ResNet50 for spatial features and a hybrid sequential modeling approach with LSTM and GRU gating.",
+        "retreived": [
+            1,
+            3,
+            5
+        ],
+        "pages": [
+            2,
+            3
+        ],
+        "question": "What kind of model do the authors propose?"
+    },
+    {
+        "response": "ResNet50 extracts a 2048-dimensional feature vector from each image.",
+        "retreived": [
+            2,
+            4,
+            5
+        ],
+        "pages": [
+            1,
+            2
+        ],
+        "question": "What is the size of the feature vector extracted by ResNet50?"
+    },
+    {
+        "response": "The LSTM layer has 128 units.",
+        "retreived": [
+            1,
+            4
+        ],
+        "pages": [
+            1,
+            3
+        ],
+        "question": "How many units does the LSTM layer have?"
+    },
+    {
+        "response": "The GRU layer has 64 units.",
+        "retreived": [
+            2,
+            4
+        ],
+        "pages": [
+            1,
+            3
+        ],
+        "question": "How many units does the GRU layer have?"
+    },
+    {
+        "response": "The model predicts one of the eight emotion classes.",
+        "retreived": [
+            1,
+            3,
+            4
+        ],
+        "pages": [
+            3,
+            4
+        ],
+        "question": "How many emotion classes does the model predict?"
+    },
+    {
+        "response": "The model is trained on the CK+ dataset for facial emotion recognition.",
+        "retreived": [
+            5
+        ],
+        "pages": [
+            2
+        ],
+        "question": "Which dataset is used to train the model?"
+    },
+    {
+        "response": "A lower learning rate of 1\u00d710\u207b\u2075 is used for fine-tuning the model.",
+        "retreived": [
+            1,
+            2
+        ],
+        "pages": [
+            1,
+            3
+        ],
+        "question": "What learning rate is used for fine-tuning?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "What accuracy does the abstract report?"
+    },
+    {
+        "response": "The system provides a scalable solution for real-time emotion recognition in smart environments and psychological monitoring, as well as potential for real-time, non-invasive human\u2013computer interaction applications.",
+        "retreived": [
+            2,
+            5
+        ],
+        "pages": [
+            1,
+            4
+        ],
+        "question": "What applications does the abstract suggest for the system?"
+    },
+    {
+        "response": "FER stands for Facial Emotion Recognition.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "What does FER stand for?"
+    },
+    {
+        "response": "HCI stands for Human-Computer Interaction.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "What does HCI stand for?"
+    },
+    {
+        "response": "Traditional FER approaches relied on handcrafted features such as Local Binary Patterns (LBP) and Histogram of Oriented Gradients (HOG).",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "Which handcrafted features did traditional FER approaches rely on?"
+    },
+    {
+        "response": "Traditional handcrafted features often lack generalization across diverse datasets.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "What is the limitation of handcrafted features?"
+    },
+    {
+        "response": "Achieving high-fidelity recognition in real-time remains a formidable challenge due to the high intra-class variation in facial features, whereby the same emotion can appear different across individuals, lighting conditions, and camera angles.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "Why is real-time emotion recognition still difficult?"
+    },
+    {
+        "response": "Models based solely on spatial information may struggle to distinguish visually similar expressions like Fear and Surprise because they share spatial characteristics but differ in temporal dynamics and intensity.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "Why do spatial-only models struggle with Fear and Surprise?"
+    },
+    {
+        "response": "In the first stage, a pre-trained ResNet-50 model extracts 2048-dimensional spatial features from faces detected by an MTCNN model. In the second stage, a stacked LSTM processes these features with a GRU architecture, combining long-term dependency learning with parameter-efficient sequence refinement.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "What are the two stages of the proposed approach?"
+    },
+    {
+        "response": "The contributions include an optimized SSD-based preprocessing pipeline, the integration of ResNet50 with dual recurrent layers to improve eight-class emotion classification, and a two-phase fine-tuning strategy that stabilizes training while effectively adapting pre-trained weights to the CK+ dataset.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What are the key contributions of the paper?"
+    },
+    {
+        "response": "The section reviews ten key studies that define the current state of the art.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "How many studies does the literature survey review?"
+    },
+    {
+        "response": "On the RAF-DB dataset, MobileNetV2 achieved 58% accuracy.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What accuracy did MobileNetV2 achieve on RAF-DB?"
+    },
+    {
+        "response": "On the RAF-DB dataset, ShuffleNetV2 achieved 65% accuracy.",
+        "retreived": [
+            1,
+            2
+        ],
+        "pages": [
+            2,
+            4
+        ],
+        "question": "What accuracy did ShuffleNetV2 achieve on RAF-DB?"
+    },
+    {
+        "response": "The CLCN model reached 63% accuracy on the RAF-DB dataset.",
+        "retreived": [
+            2
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What accuracy did the CLCN model reach?"
+    },
+    {
+        "response": "Pre-trained AlexNet and VGG-16 achieved only 55.0% to 56.73% accuracy on basic emotion tasks.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "How did pre-trained AlexNet and VGG-16 perform on basic emotion tasks?"
+    },
+    {
+        "response": "VGGNet achieved 73.28% accuracy.",
+        "retreived": [
+            1,
+            2,
+            3,
+            5
+        ],
+        "pages": [
+            2,
+            4
+        ],
+        "question": "What accuracy did VGGNet achieve?"
+    },
+    {
+        "response": "CNN-based student monitoring systems reported 70% accuracy on the FER-2013 dataset.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What accuracy did CNN-based student monitoring systems report on FER-2013?"
+    },
+    {
+        "response": "G\u00fcler and Akbulut achieved 97.8% accuracy by combining EEG signals with facial expressions using Transformer, LSTM, and GRU models.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What did Guler and Akbulut achieve by combining EEG with facial expressions?"
+    },
+    {
+        "response": "Research identifies illumination changes, pose variations, and occlusions as primary real-world challenges for FER.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What real-world challenges do surveys identify for FER?"
+    },
+    {
+        "response": "Robust preprocessing techniques such as MTCNN are recommended to address real-world challenges like illumination changes, pose variations, and occlusions.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "Which preprocessing technique is recommended for real-world challenges?"
+    },
+    {
+        "response": "CK+ is named as a crucial benchmark dataset for reliable evaluation.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "Which benchmark dataset is named as crucial for reliable evaluation?"
+    },
+    {
+        "response": "Tri-modal systems integrate facial expressions, speech, and EEG.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "Which three signals do tri-modal systems combine?"
+    },
+    {
+        "response": "Tri-modal systems face practical deployment challenges.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What challenge do tri-modal systems face?"
+    },
+    {
+        "response": "The architecture consists of five interconnected modules.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "How many interconnected modules does the architecture have?"
+    },
+    {
+        "response": "Faces are detected using an MTCNN model.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "Which model detects faces in the data preprocessing step?"
+    },
+    {
+        "response": "Extracted faces are resized from 48\u00d748 to 224\u00d7224.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What size are the faces resized from and to?"
+    },
+    {
+        "response": "Grayscale images are converted to a three-channel format for ResNet50 compatibility.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "Why are grayscale images converted to three channels?"
+    },
+    {
+        "response": "Images are normalized to the [0,1] range.",
+        "retreived": [
+            2
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What range are images normalized to?"
+    },
+    {
+        "response": "ResNet50 is adopted as the spatial feature extractor because its residual (shortcut) connections help mitigate vanishing gradient issues in deep networks.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "Why was ResNet50 chosen as the feature extractor?"
+    },
+    {
+        "response": "Transfer learning uses ImageNet weights.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Which pre-trained weights are used for transfer learning?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "At which layer is ResNet50 truncated?"
+    },
+    {
+        "response": "With transfer learning using ImageNet weights, the model benefits from pre-learned visual features such as edges and textures.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "What is the benefit of using ImageNet weights?"
+    },
+    {
+        "response": "Although the input is a single image, the 2048-dimensional vector is treated as a sequence of length one, enabling recurrent gating mechanisms to refine feature representation.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "How can an LSTM be used when the input is a single image?"
+    },
+    {
+        "response": "A GRU layer is added after the LSTM to further refine features with fewer parameters, reducing overfitting while preserving the ability to model complex dependencies.",
+        "retreived": [
+            3
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Why is a GRU layer added after the LSTM?"
+    },
+    {
+        "response": "The Dense layer has 256 units and uses the ReLU activation function.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "How many units does the dense layer have and which activation does it use?"
+    },
+    {
+        "response": "A dropout rate of 0.3 is used to reduce overfitting and improve generalization.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "What dropout rate is used?"
+    },
+    {
+        "response": "The final layer uses a Softmax activation function.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "What activation function does the final layer use?"
+    },
+    {
+        "response": "An NVIDIA Tesla T4 GPU with 16GB VRAM was used for training.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Which GPU was used for training?"
+    },
+    {
+        "response": "The ResNet50 model being fine-tuned has 24-M+ parameters.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "How many parameters does the ResNet50 model being fine-tuned have?"
+    },
+    {
+        "response": "Training was conducted on a cloud-based setup using an NVIDIA Tesla T4 GPU (16GB VRAM) and Ubuntu via Google Colab, with 12.7GB RAM used to manage the image data.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "What environment was the training run in?"
+    },
+    {
+        "response": "The system was built using TensorFlow 2.15.0.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Which TensorFlow version was used?"
+    },
+    {
+        "response": "OpenCV (SSD) handled face detection.",
+        "retreived": [
+            2
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Which tool handled face detection in the software architecture?"
+    },
+    {
+        "response": "The Keras Functional API connected ResNet50 with the LSTM/GRU layers.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Which Keras API connected ResNet50 to the recurrent layers?"
+    },
+    {
+        "response": "Matplotlib and Seaborn were used for evaluation, including confusion matrix analysis.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Which libraries were used for evaluation plots?"
+    },
+    {
+        "response": "A staged learning strategy was used to prevent catastrophic forgetting of ImageNet features.",
+        "retreived": [
+            1,
+            3
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Why was a staged learning strategy used?"
+    },
+    {
+        "response": "In Phase 1, the ResNet50 model is frozen, and the LSTM/GRU layers are trained with Adam (1\u00d710\u2070\u2075) to adapt to CK+ features.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "What happens in phase 1 of training?"
+    },
+    {
+        "response": "Phase 2 involves unfreezing the entire model and fine-tuning it with a lower learning rate of 1\u00d710\u207b\u2075 for careful refinement without losing general visual knowledge.",
+        "retreived": [
+            1,
+            2
+        ],
+        "pages": [
+            3
+        ],
+        "question": "What happens in phase 2 of training?"
+    },
+    {
+        "response": "A batch size of 32 was used, which was optimized to prevent Out-of-Memory (OOM) errors on the T4 GPU.",
+        "retreived": [
+            1,
+            2
+        ],
+        "pages": [
+            3
+        ],
+        "question": "What batch size was used?"
+    },
+    {
+        "response": "A batch size of 32 was chosen because it was optimized to prevent Out-of-Memory (OOM) errors on the T4 GPU.",
+        "retreived": [
+            1,
+            2
+        ],
+        "pages": [
+            3
+        ],
+        "question": "Why was that batch size chosen?"
+    },
+    {
+        "response": "A custom layer reshapes the (None, 2048) output from ResNet50 into (None, 1, 2048), forming a pseudo-sequence that enables LSTM processing.",
+        "retreived": [
+            1,
+            2,
+            3
+        ],
+        "pages": [
+            1,
+            3
+        ],
+        "question": "How is the ResNet50 output reshaped for the LSTM?"
+    },
+    {
+        "response": "The model achieved 87% test accuracy across eight emotion classes.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "What test accuracy does the results section report?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "What are the macro and weighted F1-scores?"
+    },
+    {
+        "response": "The confusion matrix indicates perfect classification for the Surprise emotion.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "Which emotion was classified perfectly?"
+    },
+    {
+        "response": "Neutral showed strong performance.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "Apart from Surprise, which emotion showed strong performance?"
+    },
+    {
+        "response": "The standalone LSTM achieved an accuracy of 85.4%.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "What accuracy did the standalone LSTM achieve?"
+    },
+    {
+        "response": "The standalone GRU achieved an accuracy of 86.6%.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "What accuracy did the standalone GRU achieve?"
+    },
+    {
+        "response": "The LSTM+GRU model achieved an accuracy of 89.4% in Table II.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "What accuracy did the LSTM+GRU model achieve in Table II?"
+    },
+    {
+        "response": "The standalone GRU model performed better than the standalone LSTM, achieving an accuracy of 86.6% compared to the LSTM's 85.4%.",
+        "retreived": [
+            2
+        ],
+        "pages": [
+            4
+        ],
+        "question": "Which performed better on its own, LSTM or GRU?"
+    },
+    {
+        "response": "The hybrid model improves accuracy by approximately 3.2% over the standalone GRU model.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "How much does the hybrid model improve over the standalone GRU?"
+    },
+    {
+        "response": "The training and validation accuracy is shown over 100 epochs.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "Over how many epochs is training and validation accuracy shown?"
+    },
+    {
+        "response": "The model converges after approximately 45 epochs.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "After how many epochs does the model converge?"
+    },
+    {
+        "response": "No, the training and validation accuracy over 100 epochs shows that the model converges after approximately 45 epochs, with no significant overfitting observed.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "Was significant overfitting observed?"
+    },
+    {
+        "response": "In the comparison study reference data, the current study using ResNet50+LSTM+GRU achieved an accuracy of 89.47%, whereas VGGNet achieved 73.28% accuracy.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            4
+        ],
+        "question": "How does the current study compare with VGGNet in the comparison table?"
+    },
+    {
+        "response": "Model optimization techniques can be applied to enable deployment on low-power edge devices for real-time applications.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            5
+        ],
+        "question": "What future improvement is proposed for edge devices?"
+    },
+    {
+        "response": "Generating synthetic samples for underrepresented classes can help reduce class imbalance and improve overall performance.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            5
+        ],
+        "question": "How could class imbalance be reduced in future work?"
+    },
+    {
+        "response": "The model can be extended to process video sequences, which can allow better learning of dynamic facial expression patterns over time.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            5
+        ],
+        "question": "How could the model be extended to video?"
+    },
+    {
+        "response": "Future improvements include Edge Deployment Optimization to enable deployment on low-power edge devices for real-time applications, Data Augmentation by generating synthetic samples for underrepresented classes to reduce class imbalance and improve performance, and Video-Based Emotion Recognition to process video sequences for better learning of dynamic facial expression patterns over time.",
+        "retreived": [
+            1,
+            2
+        ],
+        "pages": [
+            5
+        ],
+        "question": "List the future scope of the work."
+    },
+    {
+        "response": "Combining facial expressions with EEG improves accuracy from 91.8% (unimodal) to 97.8% and 97.15%, respectively.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "From what to what did adding EEG improve accuracy in the bi-modal studies?"
+    },
+    {
+        "response": "MobileNetV2 is reported to perform worse than deeper residual networks.",
+        "retreived": [
+            1,
+            2
+        ],
+        "pages": [
+            2
+        ],
+        "question": "Which lightweight model is reported to perform worse than deeper residual networks?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "And how many does the GRU after it have?"
+    },
+    {
+        "response": "An MTCNN model is used for face detection.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            1
+        ],
+        "question": "Which face detector is used on it?"
+    },
+    {
+        "response": "Extracted faces are resized from 48\u00d748 to 224\u00d7224.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            2
+        ],
+        "question": "What size are they resized to after that?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "Why is it used?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "How much memory does it have?"
+    },
+    {
+        "response": "Phase 2 involves unfreezing the entire model and fine-tuning it with a lower learning rate of 1\u00d710\u207b\u2075 for careful refinement without losing general visual knowledge.",
+        "retreived": [
+            1
+        ],
+        "pages": [
+            3
+        ],
+        "question": "And what about the second phase?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "Why that number?"
+    },
+    {
+        "response": "The hybrid model improves accuracy by approximately 3.2% over the standalone GRU model.",
+        "retreived": [
+            2
+        ],
+        "pages": [
+            4
+        ],
+        "question": "How does that compare with the GRU alone?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "Which of those two is higher?"
+    },
+    {
+        "response": "Generating synthetic samples for underrepresented classes helps reduce class imbalance and improve overall performance.",
+        "retreived": [
+            4
+        ],
+        "pages": [
+            5
+        ],
+        "question": "Which of those helps with class imbalance?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "What is the capital of France?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "Who won the 2022 FIFA World Cup?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "How do I cook biryani?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "What accuracy did the model achieve on the AffectNet dataset?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "How long did the total training take in hours?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "How many images are in the training split?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "Which optimizer momentum value was used?"
+    },
+    {
+        "response": "I don't have enough information to answer this question.",
+        "retreived": [],
+        "pages": [],
+        "question": "What is the inference speed of the model in frames per second?"
+    }
+]

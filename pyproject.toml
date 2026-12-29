@@ -9,19 +9,22 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "chromadb>=1.5.9",
+    "jsonref>=1.1.0",
     "langchain>=1.7.1",
     "langchain-community>=0.4.2",
     "langchain-google-genai>=4.6.1",
+    "langchain-tavily>=0.2.18",
     "langchain-text-splitters>=1.2.0",
     "load-dotenv>=0.1.0",
     "numpy>=2.5.5",
     "pymupdf>=2.3",
     "python-dotenv>=1.2.4",
+    "ragas>=0.4.4",
     "tokenizers==0.20.3",
 ]
 
 [project.scripts]
-python-agent = "python_agent:main"
+python-agent = "src:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]

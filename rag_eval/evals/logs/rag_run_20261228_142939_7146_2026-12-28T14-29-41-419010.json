@@ -1,0 +1,131 @@
+{
+  "run_id": "20261228_142939_7146",
+  "timestamp": "2026-12-28T14:29:41.419010",
+  "query": "how are experiment results stored in ragas 0.3?",
+  "result": {
+    "answer": "Based on the provided documents, there is no mention of how experiment results are stored in ragas 0.3. The documents only discuss ragas in the context of Indian classical music.",
+    "run_id": "20261228_142939_7146"
+  },
+  "num_documents": 5,
+  "traces": [
+    {
+      "event_type": "query_start",
+      "component": "rag_system",
+      "data": {
+        "run_id": "20261228_142939_7146",
+        "question": "how are experiment results stored in ragas 0.3?",
+        "question_length": 47,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_start",
+        "query": "how are experiment results stored in ragas 0.3?",
+        "query_length": 47,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_complete",
+        "num_retrieved": 3,
+        "scores": [
+          3,
+          3,
+          1
+        ],
+        "document_ids": [
+          0,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_start",
+        "query": "how are experiment results stored in ragas 0.3?",
+        "query_length": 47,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_complete",
+        "num_retrieved": 3,
+        "scores": [
+          3,
+          3,
+          1
+        ],
+        "document_ids": [
+          0,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "event_type": "llm_call",
+      "component": "gemini_api",
+      "data": {
+        "operation": "generate_response",
+        "model": "gemini-2.5-flash",
+        "query": "how are experiment results stored in ragas 0.3?",
+        "prompt_length": 520,
+        "context_length": 223,
+        "num_context_docs": 3
+      }
+    },
+    {
+      "event_type": "llm_response",
+      "component": "gemini_api",
+      "data": {
+        "operation": "generate_response",
+        "response_length": 178,
+        "usage": {
+          "cache_tokens_details": null,
+          "cached_content_token_count": null,
+          "candidates_token_count": 38,
+          "candidates_tokens_details": null,
+          "prompt_token_count": 97,
+          "prompt_tokens_details": [
+            {
+              "modality": "TEXT",
+              "token_count": 97
+            }
+          ],
+          "thoughts_token_count": null,
+          "tool_use_prompt_token_count": null,
+          "tool_use_prompt_tokens_details": null,
+          "total_token_count": 135,
+          "traffic_type": null,
+          "service_tier": "standard"
+        },
+        "model": "gemini-2.5-flash"
+      }
+    },
+    {
+      "event_type": "query_complete",
+      "component": "rag_system",
+      "data": {
+        "run_id": "20261228_142939_7146",
+        "success": true,
+        "response_length": 178,
+        "num_retrieved": 3
+      }
+    }
+  ]
+}

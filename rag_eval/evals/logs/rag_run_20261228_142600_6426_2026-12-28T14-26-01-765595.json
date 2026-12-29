@@ -1,0 +1,119 @@
+{
+  "run_id": "20261228_142600_6426",
+  "timestamp": "2026-12-28T14:26:01.765595",
+  "query": "What metrics are supported in ragas 0.3?",
+  "result": {
+    "answer": "Answer: Based on the provided documents, there is no mention of ragas 0.3 or any supported metrics. The documents only discuss ragas as melodic frameworks in Indian classical music used to evoke specific emotions.",
+    "run_id": "20261228_142600_6426"
+  },
+  "num_documents": 5,
+  "traces": [
+    {
+      "event_type": "query_start",
+      "component": "rag_system",
+      "data": {
+        "run_id": "20261228_142600_6426",
+        "question": "What metrics are supported in ragas 0.3?",
+        "question_length": 40,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_start",
+        "query": "What metrics are supported in ragas 0.3?",
+        "query_length": 40,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_complete",
+        "num_retrieved": 3,
+        "scores": [
+          3,
+          3,
+          1
+        ],
+        "document_ids": [
+          0,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_start",
+        "query": "What metrics are supported in ragas 0.3?",
+        "query_length": 40,
+        "top_k": 3,
+        "total_documents": 5
+      }
+    },
+    {
+      "event_type": "retrieval",
+      "component": "retriever",
+      "data": {
+        "operation": "retrieve_complete",
+        "num_retrieved": 3,
+        "scores": [
+          3,
+          3,
+          1
+        ],
+        "document_ids": [
+          0,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "event_type": "llm_call",
+      "component": "gemini_api",
+      "data": {
+        "operation": "generate_response",
+        "model": "gemini-2.5-flash",
+        "query": "What metrics are supported in ragas 0.3?",
+        "prompt_length": 513,
+        "context_length": 223,
+        "num_context_docs": 3
+      }
+    },
+    {
+      "event_type": "llm_response",
+      "component": "gemini_api",
+      "data": {
+        "operation": "generate_response",
+        "response_length": 213,
+        "usage": {
+          "completion_tokens": 43,
+          "prompt_tokens": 129,
+          "total_tokens": 172,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "model": "gemini-2.5-flash"
+      }
+    },
+    {
+      "event_type": "query_complete",
+      "component": "rag_system",
+      "data": {
+        "run_id": "20261228_142600_6426",
+        "success": true,
+        "response_length": 213,
+        "num_retrieved": 3
+      }
+    }
+  ]
+}

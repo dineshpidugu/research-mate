@@ -1,0 +1,50 @@
+[
+    {
+        "user_input": "What is the title of the paper?",
+        "retrieved_contexts": [
+            ". I. INTRODUCTION Human-Computer Interaction (HCI) has evolved from basiccommand-lineinterfacestosophisticatedsystems capableofunderstandinghumanintentandstate.Atthe core of this evolution is Facial Emotion Recognition (FER), a field dedicated to enabling machines to identify, process, and react to human expressions",
+            ". Krishna Sameera Assistant Professor, Dept of IT, ANITS, Sangivalasa, Visakhapatnam sameera.it@anits.edu.in [2]Pidugu Dinesh A22126511167 pidugudinesh.22.it@anits.edu.in [3]Chinnala Chaitanya Naidu A22126511134 chinnalachaitanyanaidu.22.it@anits.edu.in [4]Gulivindala Sudeer Dora A22126511142 gulivindalasudeerdora.22.it@anits.edu.in [5]Allada Pavan Kumar A22126511204 alladapavankumar.le23.it@anits.edu.in ABSTRACT",
+            "[5]Allada Pavan Kumar A22126511204 alladapavankumar.le23.it@anits.edu.in ABSTRACT FacialEmotionRecognition(FER)remainschallenginginhuman\u2013computerinteraction,astraditionalmodelsoften fail to capturecomplexspatialandsequentialdependenciesneededforaccurateclassification.Toaddressthis,we developedahybriddeeplearningmodelcombiningapre-trainedResNet50CNNwithrecurrentlayers,specifically Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU)",
+            ". [4]Gursesli,MustafaCan,etal.\"Facialemotionrecognition (FER)throughcustomlightweightCNNmodel:performance evaluation in public datasets.\" IEEE access 12 (2024): 45543-45559. [5]G\u00fcler, Song\u00fcl Erdem, and Fatma Patlar Akbulut. \"Multimodal emotion recognition: emotion classification through the integration ofeegandfacialexpressions.\"IEEE Access(2025). [6]Ko, Byoung Chul. \"A brief review of facial emotion recognition based on visual information.\" sensors 18.2 (2018): 401",
+            ". [17]Mateus, Baldu\u00edno C\u00e9sar, et al. \"Comparing LSTM and GRU modelstopredicttheconditionofapulppaperpress.\" Energies 14.21 (2021): 6958. [18] Winarno, Sri, et al. \"Efficient GRU-based Facial Expression Recognition with Adaptive Loss Selection.\" Statistics, Optimization & Information Computing 14.6 (2025): 3468-3499. [19]Bhuria, Ruchika"
+        ],
+        "reference": "Unimodal Emotion Recognition from Facial Expressions Using Deep Learning.",
+        "response": "I don't have enough information to answer this question."
+    },
+    {
+        "user_input": "Who is the Assistant Professor among the authors?",
+        "retrieved_contexts": [
+            ". Krishna Sameera Assistant Professor, Dept of IT, ANITS, Sangivalasa, Visakhapatnam sameera.it@anits.edu.in [2]Pidugu Dinesh A22126511167 pidugudinesh.22.it@anits.edu.in [3]Chinnala Chaitanya Naidu A22126511134 chinnalachaitanyanaidu.22.it@anits.edu.in [4]Gulivindala Sudeer Dora A22126511142 gulivindalasudeerdora.22.it@anits.edu.in [5]Allada Pavan Kumar A22126511204 alladapavankumar.le23.it@anits.edu.in ABSTRACT",
+            ". [17]Mateus, Baldu\u00edno C\u00e9sar, et al. \"Comparing LSTM and GRU modelstopredicttheconditionofapulppaperpress.\" Energies 14.21 (2021): 6958. [18] Winarno, Sri, et al. \"Efficient GRU-based Facial Expression Recognition with Adaptive Loss Selection.\" Statistics, Optimization & Information Computing 14.6 (2025): 3468-3499. [19]Bhuria, Ruchika",
+            ". IEEE, 2019. [2] Pratama, Ivan Putra, andNovitaKurniaNingrum.\"Face recognition usingMTCNNfacedetection,ResNetV1feature embeddings, and SVM classification.\" Journal of Applied Informatics and Computing9.5 (2025): 2049-2058. [3]Yunita, Ariana, et al. \"Performance analysis of neural network architectures for time series forecasting: A comparative study of RNN, LSTM, GRU, and hybrid models.\" MethodsX 15 (2025): 103462",
+            "[5]Allada Pavan Kumar A22126511204 alladapavankumar.le23.it@anits.edu.in ABSTRACT FacialEmotionRecognition(FER)remainschallenginginhuman\u2013computerinteraction,astraditionalmodelsoften fail to capturecomplexspatialandsequentialdependenciesneededforaccurateclassification.Toaddressthis,we developedahybriddeeplearningmodelcombiningapre-trainedResNet50CNNwithrecurrentlayers,specifically Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU)",
+            ". [19]Bhuria, Ruchika. \"Feature extraction and classification performance of fine-tuned ResNet-50 in plant species recognition.\" 2024 2ndinternationalconferenceonadvances in computation, communication and information technology (ICAICCIT). Vol. 1. IEEE, 2024. [20]Shahzad,H.M.,etal.\"Hybridfacialemotionrecognition using CNN-based features.\" Applied Sciences 13.9 (2023): 5572."
+        ],
+        "reference": "V. Krishna Sameera, Assistant Professor in the Department of IT.",
+        "response": "Krishna Sameera is the Assistant Professor in the Dept of IT at ANITS."
+    },
+    {
+        "user_input": "Which institution are the authors from?",
+        "retrieved_contexts": [
+            ". Krishna Sameera Assistant Professor, Dept of IT, ANITS, Sangivalasa, Visakhapatnam sameera.it@anits.edu.in [2]Pidugu Dinesh A22126511167 pidugudinesh.22.it@anits.edu.in [3]Chinnala Chaitanya Naidu A22126511134 chinnalachaitanyanaidu.22.it@anits.edu.in [4]Gulivindala Sudeer Dora A22126511142 gulivindalasudeerdora.22.it@anits.edu.in [5]Allada Pavan Kumar A22126511204 alladapavankumar.le23.it@anits.edu.in ABSTRACT",
+            ". IEEE, 2019. [2] Pratama, Ivan Putra, andNovitaKurniaNingrum.\"Face recognition usingMTCNNfacedetection,ResNetV1feature embeddings, and SVM classification.\" Journal of Applied Informatics and Computing9.5 (2025): 2049-2058. [3]Yunita, Ariana, et al. \"Performance analysis of neural network architectures for time series forecasting: A comparative study of RNN, LSTM, GRU, and hybrid models.\" MethodsX 15 (2025): 103462",
+            ". [19]Bhuria, Ruchika. \"Feature extraction and classification performance of fine-tuned ResNet-50 in plant species recognition.\" 2024 2ndinternationalconferenceonadvances in computation, communication and information technology (ICAICCIT). Vol. 1. IEEE, 2024. [20]Shahzad,H.M.,etal.\"Hybridfacialemotionrecognition using CNN-based features.\" Applied Sciences 13.9 (2023): 5572.",
+            ". Biomed. Res.27.45 (2024): 12252-12261. [14]Talebi, Hossein, and Peyman Milanfar. \"Learning to resize images forcomputervisiontasks.\"Proceedingsofthe IEEE/CVF international conference on computer vision. 2021. [15]Chaki, Jyotismita,andNilanjanDey.Abeginner\u2019sguide to image preprocessing techniques. CRC Press, 2018. [16]Yu, Jiahui, and Konstantinos Spiliopoulos. \"Normalization effects on deep neural networks.\" arXiv preprint arXiv:2209.01018 (2022). [17]Mateus, Baldu\u00edno C\u00e9sar, et al",
+            ". [17]Mateus, Baldu\u00edno C\u00e9sar, et al. \"Comparing LSTM and GRU modelstopredicttheconditionofapulppaperpress.\" Energies 14.21 (2021): 6958. [18] Winarno, Sri, et al. \"Efficient GRU-based Facial Expression Recognition with Adaptive Loss Selection.\" Statistics, Optimization & Information Computing 14.6 (2025): 3468-3499. [19]Bhuria, Ruchika"
+        ],
+        "reference": "ANITS, Sangivalasa, Visakhapatnam.",
+        "response": "ANITS"
+    },
+    {
+        "user_input": "Name the authors of the paper.",
+        "retrieved_contexts": [
+            ". Krishna Sameera Assistant Professor, Dept of IT, ANITS, Sangivalasa, Visakhapatnam sameera.it@anits.edu.in [2]Pidugu Dinesh A22126511167 pidugudinesh.22.it@anits.edu.in [3]Chinnala Chaitanya Naidu A22126511134 chinnalachaitanyanaidu.22.it@anits.edu.in [4]Gulivindala Sudeer Dora A22126511142 gulivindalasudeerdora.22.it@anits.edu.in [5]Allada Pavan Kumar A22126511204 alladapavankumar.le23.it@anits.edu.in ABSTRACT",
+            ". IEEE, 2019. [2] Pratama, Ivan Putra, andNovitaKurniaNingrum.\"Face recognition usingMTCNNfacedetection,ResNetV1feature embeddings, and SVM classification.\" Journal of Applied Informatics and Computing9.5 (2025): 2049-2058. [3]Yunita, Ariana, et al. \"Performance analysis of neural network architectures for time series forecasting: A comparative study of RNN, LSTM, GRU, and hybrid models.\" MethodsX 15 (2025): 103462",
+            ". [17]Mateus, Baldu\u00edno C\u00e9sar, et al. \"Comparing LSTM and GRU modelstopredicttheconditionofapulppaperpress.\" Energies 14.21 (2021): 6958. [18] Winarno, Sri, et al. \"Efficient GRU-based Facial Expression Recognition with Adaptive Loss Selection.\" Statistics, Optimization & Information Computing 14.6 (2025): 3468-3499. [19]Bhuria, Ruchika",
+            ". [4]Gursesli,MustafaCan,etal.\"Facialemotionrecognition (FER)throughcustomlightweightCNNmodel:performance evaluation in public datasets.\" IEEE access 12 (2024): 45543-45559. [5]G\u00fcler, Song\u00fcl Erdem, and Fatma Patlar Akbulut. \"Multimodal emotion recognition: emotion classification through the integration ofeegandfacialexpressions.\"IEEE Access(2025). [6]Ko, Byoung Chul. \"A brief review of facial emotion recognition based on visual information.\" sensors 18.2 (2018): 401",
+            "[5]Allada Pavan Kumar A22126511204 alladapavankumar.le23.it@anits.edu.in ABSTRACT FacialEmotionRecognition(FER)remainschallenginginhuman\u2013computerinteraction,astraditionalmodelsoften fail to capturecomplexspatialandsequentialdependenciesneededforaccurateclassification.Toaddressthis,we developedahybriddeeplearningmodelcombiningapre-trainedResNet50CNNwithrecurrentlayers,specifically Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU)"
+        ],
+        "reference": "V. Krishna Sameera, Pidugu Dinesh, Chinnala Chaitanya Naidu, Gulivindala Sudeer Dora and Allada Pavan Kumar.",
+        "response": "The authors of the paper are Krishna Sameera, Pidugu Dinesh, Chinnala Chaitanya Naidu, Gulivindala Sudeer Dora, and Allada Pavan Kumar."
+    }
+]

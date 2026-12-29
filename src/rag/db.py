@@ -1,17 +1,13 @@
+from pathlib import Path
+
 import chromadb
-from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from dotenv import load_dotenv
+from langchain_google_genai import GoogleGenerativeAIEmbeddings
 
 load_dotenv()
 
-client = chromadb.PersistentClient(path="./chroma_langchain_db")
+DB_DIR = Path(__file__).resolve().parents[2] / "chroma_langchain_db"
 
-embedding = GoogleGenerativeAIEmbeddings(
-    model="models/gemini-embedding-001"
-)
-
-collection = client.get_or_create_collection(
-    name="documents",
-    embedding_function=None
-)
-
+client = chromadb.PersistentClient(path=str(DB_DIR))
+collection = client.get_or_create_collection(name="documents", embedding_function=None)
+embedding = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
