@@ -21,7 +21,8 @@ Follow the fact check report:
 - Mark unverified claims as "unverified".
 
 If the findings do not answer part of the topic, say so. Do not invent sources.
-Write clear headings and short paragraphs."""),
+Write clear headings and short paragraphs.
+Do not write code. If code was requested, it is added after your answer."""),
     ("human", """Topic: {topic}
 
 Plan:
@@ -41,10 +42,12 @@ finalchain = final_prompt | llm | StrOutputParser()
 
 
 def final_answer(state: State):
-    return {"final_response": finalchain.invoke({
+    answer = finalchain.invoke({
         "topic": state["topic"],
         "plan": state["plan"],
         "web_search": state["web_search"],
         "doc_search": state["doc_search"],
         "fact_check": state["fact_check"],
-    })}
+    })
+    code = state.get("code")
+    return {"final_response": f"{answer}\n\n## Code\n\n{code}" if code else answer}

@@ -13,3 +13,5 @@ class State(TypedDict):
     passed: bool
     search_query: str
     retries: int
+    code : str
+    code_generate :bool

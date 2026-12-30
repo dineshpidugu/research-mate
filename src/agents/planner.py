@@ -1,14 +1,18 @@
-from langchain_google_genai import GoogleGenerativeAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_core.output_parsers import StrOutputParser
+from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 
 load_dotenv()
 
 from graph.state import State
-llm = GoogleGenerativeAI(
-    model="gemini-2.5-flash"
-)
+
+class Plan(BaseModel):
+    plan: str = Field(description="The full research plan with all its sections.")
+    code_generate: bool = Field(description="True only if the topic needs Python code to be written.")
+
+
+llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
 
 prompt = ChatPromptTemplate.from_messages([
     ("system", """You are the planner in a research pipeline. You do not answer the topic yourself.
@@ -27,13 +31,17 @@ Write the plan with these sections:
 - Answer outline: the headings of the final answer, in order.
 
 Do not state facts about the topic as if they were confirmed. If the topic is vague,
-say what you assumed. Keep the plan short."""),
+say what you assumed. Keep the plan short.
+
+Also decide code_generate. Set it to true only if the user asks for code, a script or a program,
+or the answer clearly needs runnable Python. Set it to false for explanations and research."""),
     ("human", "Topic: {topic}"),
 ])
 
-chain = prompt | llm | StrOutputParser()
+chain = prompt | llm.with_structured_output(Plan)
 
 def planner(state : State):
-    return {"plan": chain.invoke({"topic": state["topic"]})}
+    result = chain.invoke({"topic": state["topic"]})
+    return {"plan": result.plan, "code_generate": result.code_generate}
 
 

@@ -201,7 +201,6 @@ def finalize_node(state: AgentState) -> dict:
     return {"final_response": response}
 
 
-# --- Conditional Routing ---
 def route_after_review(state: AgentState) -> Literal["execute", "correct", "finalize"]:
     if state["security_blocked"]:
         return "finalize"
@@ -250,13 +249,31 @@ def build_agent():
             "correct": "correct",
         },
     )
-
-    # Corrected code goes back through review before re-execution
     graph.add_edge("correct", "review")
     graph.add_edge("finalize", END)
 
     return graph.compile()
 
+
+def generate_code(task :str):
+    initial_state = {
+            "task": (
+                task
+            ),
+            "code": "",
+            "review_approved": False,
+            "security_blocked": False,
+            "feedback": "",
+            "stdout": "",
+            "stderr": "",
+            "has_error": False,
+            "retries": 0,
+            "max_retries": 3,
+            "final_response": "",
+        }
+    agent = build_agent()
+    response = agent.invoke(initial_state)
+    return response["final_response"]
 
 if __name__ == "__main__":
     # assert os.environ.get("GEMINI_API_KEY"), "Set GEMINI_API_KEY before running."

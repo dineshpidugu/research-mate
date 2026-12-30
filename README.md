@@ -3,7 +3,7 @@
 Two LLM projects built with LangChain, LangGraph and Gemini:
 
 1. **RAG chatbot**: answers questions about a PDF (`src/docs/Final_PAPER.pdf`).
-2. **Research pipeline**: five agents that plan, search the web and local documents, fact check, and write an answer.
+2. **Research pipeline**: agents that plan, search the web and local documents, fact check, write Python code when the topic needs it, and write an answer.
 
 ## Setup
 
@@ -45,24 +45,50 @@ Running `rag.ingest` again replaces the chunks for that PDF.
 ## Research pipeline
 
 ```bash
-uv run python -m graph.workflow
+uv run main.py
 ```
 
 Enter a topic when asked.
 
-```
-planner → websearch ─┬→ fact_checker ──pass──→ final_answer
-        → docsearch ─┘       │
-             websearch ←──fail (at most 2 retries)
+```mermaid
+flowchart LR
+    planner --> websearch
+    planner --> docsearch
+    planner -. code needed .-> coder
+    websearch --> fact_checker
+    docsearch --> fact_checker
+    fact_checker -. fail, at most 2 retries .-> websearch
+    fact_checker -. pass or out of retries .-> final_answer
+    coder --> final_answer
 ```
 
 | Agent | What it does |
 |---|---|
-| `planner` | Writes the research plan |
+| `planner` | Writes the research plan and decides whether Python code is needed |
 | `websearch` | Searches with Tavily and summarizes the results with source URLs |
 | `docsearch` | Summarizes what the local documents say, with page numbers |
 | `fact_checker` | Labels claims as supported, contradicted or unverified, and requests another web search if needed |
-| `final_answer` | Writes the answer from the findings and the fact check report |
+| `coder` | Generates, reviews, runs and fixes Python code, when needed |
+| `final_answer` | Writes the answer from the findings and the fact check report, then adds the code result |
+
+`final_answer` waits for all branches to finish, so it runs once.
+
+### Code generation
+
+The `coder` node runs alongside the searches and works from the topic only. It has its own graph in `src/python_agent/code_agent.py`:
+
+```
+generate → review → execute → finalize
+```
+
+A failed review or run goes to a correction step, at most 3 times. Code flagged as a security risk is not run.
+
+**Warning:** approved code runs on your machine without asking you. The review, temporary folder and 10 second timeout are not a sandbox.
+
+Example topics:
+
+- `Write Python code to find the first 12 prime numbers and their sum` (uses the coder)
+- `What is the capital of France?` (skips the coder)
 
 ## Evaluation
 
@@ -91,6 +117,7 @@ On the Gemini free tier, scoring can be slow or fail because of rate limits.
 | `src/rag/` | PDF extraction, ingestion, retrieval and chatbot |
 | `src/agents/` | The research pipeline agents |
 | `src/graph/` | Pipeline state and workflow |
+| `src/python_agent/` | Code generation agent |
 | `src/evals/` | Ragas evaluation script |
 | `src/datasets/` | Evaluation questions and answers |
 | `src/docs/` | Source PDF |
